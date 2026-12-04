@@ -35,11 +35,7 @@ This sample demonstrates how to display notification badges within a Syncfusion 
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the `BlazorApp_Badge` project directory.
-
-```bash
-cd BlazorApp_Badge
-```
+3. Ensure you are in the repository root directory, where the `BlazorApp_Badge.csproj` file is located.
 4. Restore project dependencies:
 
 ```bash
